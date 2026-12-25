@@ -66,6 +66,8 @@ Account snapshot taken on **22 December 2026**. The update logs cover a separate
 
 ## Credits and license
 
+Enable **Stud UI style** in Theme for a studded section list, raised buttons and section headers. Adapted from [Stud UI Clean Roblox](https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox) ([MIT](assets/StudUI-LICENSE.txt)), with [Montserrat](https://github.com/google/fonts/tree/main/ofl/montserrat) ([OFL](assets/Montserrat-OFL.txt)).
+
 LotusTok builds on **narezany’s [MargyT](https://git.narez.xyz/narezany/MargyT)**. The original build command and Java namespace remain for compatibility. Thanks to [ReLotus](https://github.com/RabNedoCoder/ReLotus) for the Material themes, chat styling and telemetry changes adapted here, and @furamira for ghost mode ideas.
 
 [GPL-3.0-or-later](LICENSE) with [additional terms under Section 7](ADDITIONAL-TERMS.md). Keep upstream attribution and support notices visible in derivative builds. Google’s Material icons under [icons](icons/) use Apache 2.0.

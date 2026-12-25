@@ -756,6 +756,11 @@ public class SettingsActivity extends Activity {
             rebuildAfterSwitchAnimation();
         }));
         theme.addView(line());
+        theme.addView(liveToggleRow("view_compact", StudUi.title(), StudUi.enabled(this), on -> {
+            StudUi.enable(this, on);
+            rebuildAfterSwitchAnimation();
+        }));
+        theme.addView(line());
         theme.addView(themeColoursHead());
         if (themeColoursOpen) {
             theme.addView(line());
@@ -3873,6 +3878,7 @@ public class SettingsActivity extends Activity {
         LinearLayout results = card();
         int found = 0;
         found+=searchControl(results,Text.THEME,roundIconsTitle(),SettingsIconStyle.enabled());
+        found+=searchControl(results,Text.THEME,StudUi.title(),StudUi.enabled(this));
         found+=searchControl(results,Text.FEED,Text.HIDE_ADS,Feed.isEnabled());
         found+=searchControl(results,Text.FEED,Text.HIDE_LIVE,Feed.hides(Feed.KEY_LIVE));
         found+=searchControl(results,Text.FEED,Text.HIDE_PHOTOS,Feed.hides(Feed.KEY_PHOTOS));
@@ -3969,6 +3975,9 @@ public class SettingsActivity extends Activity {
         view.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         view.setLetterSpacing(0.01f);
         view.setPadding(dp(28), dp(24), dp(16), dp(8));
+        if (StudUi.enabled(this)) {
+            view = StudUi.banner(this, text);
+        }
         sectionTargets.put(text, view);
         return view;
     }

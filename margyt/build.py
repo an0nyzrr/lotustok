@@ -566,7 +566,8 @@ class Build:
         """
         asset_root = os.path.join(self.root, "assets")
         entries = emoji_asset_entries(asset_root)
-        for image in ("burn_eye_open.png", "burn_eye_closed.png", "hero_petals.png",
+        for image in ("Montserrat.ttf", "Montserrat-OFL.txt", "StudUI-LICENSE.txt",
+                      "burn_eye_open.png", "burn_eye_closed.png", "hero_petals.png",
                       "winter_tree.webp", "winter_ornaments.png"):
             entries.append(("assets/margyt/" + image, os.path.join(asset_root, image)))
         for destination, path in entries:

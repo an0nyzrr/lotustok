@@ -48,6 +48,10 @@ final class SettingsHome {
                 (r.primary & 0xFFFFFF) | 0x33000000, r.ink, 48);
         end.setContentDescription(description);
         end.setOnClickListener(v -> right.run());
+        if (StudUi.enabled(context)) {
+            StudUi.face(left, StudUi.RED);
+            StudUi.face(end, StudUi.BLUE);
+        }
         bar.addView(end);
         return bar;
     }
@@ -84,6 +88,7 @@ final class SettingsHome {
 
     /** The label of the list and the list itself, as one block. */
     static View sections(Context context, ProfileM3.Roles r, List<Section> list) {
+        if (StudUi.enabled(context)) return StudUi.sections(context, list);
         float unit = context.getResources().getDisplayMetrics().density;
         LinearLayout block = new LinearLayout(context);
         block.setOrientation(LinearLayout.VERTICAL);
@@ -244,6 +249,7 @@ final class SettingsHome {
 
     private static View button(Context context, ProfileM3.Roles r, Drawable glyph, String text, Runnable tap, boolean first) {
         float unit = context.getResources().getDisplayMetrics().density;
+        if (StudUi.enabled(context)) return StudUi.button(context, text, tap, first ? StudUi.BLUE : StudUi.GREEN);
         LinearLayout button = new LinearLayout(context);
         button.setOrientation(LinearLayout.HORIZONTAL);
         button.setGravity(Gravity.CENTER);

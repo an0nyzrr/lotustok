@@ -33,6 +33,7 @@ final class Local {
     }
 
     static {
+        add("Оформление Stud UI", "Оформлення Stud UI", "Stud UI style");
         add("Цветные круглые значки", "Кольорові круглі значки", "Colorful round icons");
         add("Стиль панели", "Стиль панелі", "Bar style");
         add("Стандартная панель TikTok", "Стандартна панель TikTok", "Default TikTok bar");
